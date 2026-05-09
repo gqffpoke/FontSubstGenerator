@@ -1,5 +1,5 @@
 rules:
-  - description: Noto Sans JP
+  - description: Gen Interface JP
     keys:
       # MS Pゴシック
       - MS PGothic
@@ -45,8 +45,8 @@ rules:
       - X-LocaleSpecific
       - X-LocaleSpecific-Light
       - X-LocaleSpecific-Extrabold
-    value: Noto Sans JP
-  - description: Noto Sans JP Light
+    value: Gen Interface JP
+  - description: Gen Interface JP Light
     keys:
       # 游ゴシック Light
       - Yu Gothic Light
@@ -55,8 +55,8 @@ rules:
       - YuGothic-Light
       - 游ゴシック Light
       - 游ゴシック-Light
-    value: Noto Sans JP Light
-  - description: Noto Sans JP Medium
+    value: Gen Interface JP Light
+  - description: Gen Interface JP Medium
     keys:
       # 游ゴシック Medium
       - Yu Gothic M
@@ -74,8 +74,8 @@ rules:
       - 游ゴシックM
       - 游ゴシック Medium
       - 游ゴシック-Medium
-    value: Noto Sans JP Medium
-  - description: Noto Sans JP Bold
+    value: Gen Interface JP Medium
+  - description: Gen Interface JP Bold
     keys:
       # 游ゴシック Bold
       - Yu Gothic Bold
@@ -84,7 +84,7 @@ rules:
       - YuGothic-Bold
       - 游ゴシック Bold
       - 游ゴシック-Bold
-    value: Noto Sans JP Bold
+    value: Gen Interface JP Bold
   - description: Noto Serif JP
     keys:
       - MS P明朝
