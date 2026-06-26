@@ -40,6 +40,9 @@ bun run index.ts
 3. 各 `keys` を `value` に対応づけた `.reg` ファイルを生成する
 4. `output/output.reg` に書き出す
 
+
+一度`HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontSubstitutes`のフォルダを削除し、`regs/FontSubstitutes.original.reg`実行後、`output/output.reg`を実行する。
+
 ## 設定ファイル
 
 設定は `config/config.yaml` に記述します。スキーマは次の通りです。

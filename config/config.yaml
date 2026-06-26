@@ -1,6 +1,10 @@
 rules:
   - description: Gen Interface JP
     keys:
+      - 標準ゴシック
+      - ゴシック
+      - ｺﾞｼｯｸ
+      - MS Shell Dlg
       # MS Pゴシック
       - MS PGothic
       - MS Pゴシック
@@ -46,47 +50,9 @@ rules:
       - X-LocaleSpecific-Light
       - X-LocaleSpecific-Extrabold
     value: Gen Interface JP
-  - description: Gen Interface JP Light
-    keys:
-      # 游ゴシック Light
-      - Yu Gothic Light
-      - Yu Gothic-Light
-      - YuGothic Light
-      - YuGothic-Light
-      - 游ゴシック Light
-      - 游ゴシック-Light
-    value: Gen Interface JP Light
-  - description: Gen Interface JP Medium
-    keys:
-      # 游ゴシック Medium
-      - Yu Gothic M
-      - Yu Gothic-M
-      - Yu GothicM
-      - Yu Gothic Medium
-      - Yu Gothic-Medium
-      - YuGothic M
-      - YuGothic-M
-      - YuGothicM
-      - YuGothic Medium
-      - YuGothic-Medium
-      - 游ゴシック M
-      - 游ゴシック-M
-      - 游ゴシックM
-      - 游ゴシック Medium
-      - 游ゴシック-Medium
-    value: Gen Interface JP Medium
-  - description: Gen Interface JP Bold
-    keys:
-      # 游ゴシック Bold
-      - Yu Gothic Bold
-      - Yu Gothic-Bold
-      - YuGothic Bold
-      - YuGothic-Bold
-      - 游ゴシック Bold
-      - 游ゴシック-Bold
-    value: Gen Interface JP Bold
   - description: Noto Serif JP
     keys:
+      - 標準明朝
       - MS P明朝
       - ＭＳ Ｐ明朝
       - MS PMincho
@@ -101,8 +67,10 @@ rules:
   - description: Inter Variable Text
     keys:
       - Arial
+      - Helv
       - Helvetica
       - Helvetica Neue
+      - ﾍﾙﾍﾞﾁｶ
       - Lucida Grande
       - Lucida Sans Unicode
       - Open Sans
@@ -126,6 +94,7 @@ rules:
       - Consolas
       - Courier
       - Courier New
+      - ｸｰﾘｴ
       - Liberation Mono
       - Lucida Console
       - Menlo
